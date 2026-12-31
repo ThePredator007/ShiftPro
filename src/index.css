@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #0f1117;
+    --bg-surface: #161a23;
+    --bg-elevated: #1e2330;
+    --bg-hover: #252b3b;
+    --border-hairline: #2a3142;
+    --text-primary: #e6eaf2;
+    --text-secondary: #94a0b8;
+    --text-muted: #64748b;
+  }
+
+  * {
+    box-sizing: border-box;
+    border-color: var(--border-hairline);
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Muted crimson diagonal-hatched unavailability zone (Dark Mode) */
+.unavail-hatch {
+  background-color: rgba(225, 85, 102, 0.08);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(225, 85, 102, 0.16),
+    rgba(225, 85, 102, 0.16) 6px,
+    transparent 6px,
+    transparent 12px
+  );
+  border: 1px solid rgba(225, 85, 102, 0.28);
+}
+
+/* Print-friendly Light Mode unavailability zone */
+.unavail-hatch-light {
+  background-color: rgba(220, 38, 38, 0.06);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(220, 38, 38, 0.14),
+    rgba(220, 38, 38, 0.14) 6px,
+    transparent 6px,
+    transparent 12px
+  );
+  border: 1px solid rgba(220, 38, 38, 0.28);
+}
+
+/* Subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f1117;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a3142;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b455e;
+}
